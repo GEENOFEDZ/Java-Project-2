@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Character Counter</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white p-6 rounded-xl shadow-md w-full max-w-md">
+    <h2 class="text-xl font-semibold mb-2">Message Box</h2>
+    <p class="text-sm text-gray-500 mb-3">200 characters max</p>
+
+    <textarea
+      id="message"
+      placeholder="Type your message..."
+      class="w-full h-32 p-3 border rounded-lg resize-none focus:outline-none focus:ring-2 focus:ring-blue-500"
+    ></textarea>
+
+    <div class="flex justify-between mt-2">
+      <p id="counter" class="text-sm text-gray-600">
+        0 / 200 characters
+      </p>
+      <p id="warning" class="text-sm text-red-500 hidden">
+        Character limit reached!
+      </p>
+    </div>
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
